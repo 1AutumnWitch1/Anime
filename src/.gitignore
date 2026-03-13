@@ -1,0 +1,13 @@
+# 忽略 Maven 编译生成的文件夹
+target/
+
+# 忽略 IDE（IntelliJ IDEA）的配置文件
+.idea/
+*.iml
+
+# 忽略日志文件
+*.log
+
+# 忽略操作系统生成的临时文件
+.DS_Store
+Thumbs.db
